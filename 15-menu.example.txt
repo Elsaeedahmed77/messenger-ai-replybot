@@ -1,0 +1,5 @@
+Main branch menu (example)
+Falafel sandwich - 15 EGP
+Foul sandwich - 15 EGP
+Cheese crepe, medium - 60 EGP
+Cheese crepe, large - 80 EGP

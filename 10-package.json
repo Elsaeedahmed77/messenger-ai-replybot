@@ -1,0 +1,10 @@
+{
+  "name": "messenger-ai-replybot",
+  "version": "0.1.0",
+  "description": "Small self-hosted Facebook Messenger auto-reply bot for small businesses. Node.js + Gemini. Arabic-friendly.",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "check": "node --check server.js" },
+  "engines": { "node": ">=18" },
+  "license": "MIT",
+  "dependencies": { "dotenv": "^16.4.5", "express": "^4.19.2" }
+}

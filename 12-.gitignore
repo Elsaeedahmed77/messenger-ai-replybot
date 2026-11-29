@@ -1,0 +1,5 @@
+node_modules/
+.env
+menu.txt
+business.json
+*.log

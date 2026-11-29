@@ -1,0 +1,11 @@
+{
+  "name": "Example Cafe",
+  "language_instructions": "Reply in the customer's language and dialect. Keep answers short and friendly.",
+  "hotline": "000-000",
+  "hours": "Every day 8 AM to 11 PM",
+  "default_branch": "Main branch",
+  "extra_rules": [
+    "Never invent a price or an item that is not in the menu.",
+    "If you are not sure, tell the customer to call the hotline."
+  ]
+}
